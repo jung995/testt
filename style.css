@@ -1,0 +1,53 @@
+body {
+    background-image: url("images/ceiling.jpg");
+    background-size: cover;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    background-color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    padding: 10px;
+}
+.one {
+    width: 130px;
+    position: absolute;
+    top: 140px;
+    right: 500px;
+}
+.two {
+    width: 65px;
+    position: absolute;
+    top: 200px;
+    right: 325px;
+}
+.three {
+    width: 180px;
+    position: absolute;
+    top: 245px;
+    left: 54px;
+}
+.four {
+    width: 200px;
+    position: absolute;
+    top: 562px;
+    left: 405px;
+}
+.five {
+    width: 140px;
+    position: absolute;
+    top: 540px;
+    right: 180px;
+}
+.six {
+    width: 65px;
+    position: absolute;
+    top: 200px;
+    left: 500px;
+}
